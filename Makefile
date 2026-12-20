@@ -20,7 +20,7 @@ include $(DEVKITARM)/ds_rules
 # the makefile is found
 #
 #---------------------------------------------------------------------------------
-TARGET		:=	$(notdir $(CURDIR))
+TARGET		:=	westbank
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=	data

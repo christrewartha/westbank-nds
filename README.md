@@ -66,7 +66,7 @@ You need [devkitPro](https://devkitpro.org/wiki/Getting_Started) with the
 make
 ```
 
-This builds `prototype.nds`. Graphics in `gfx/` are converted with grit, and the
+This builds `westbank.nds`. Graphics in `gfx/` are converted with grit, and the
 music and sound effects in `maxmod_data/` are packed by maxmod as part of the build.
 
 Run it in a DS emulator such as [melonDS](https://melonds.kuribo64.net/) or
